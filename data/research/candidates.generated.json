@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T11:58:28.645Z",
+  "checked_at": "2026-11-28T20:17:55.063Z",
   "sources_checked": [
     "src-ftc-ai-comply",
     "src-energy-grid-anchor",
@@ -94,20 +94,49 @@
         "generated_at": "2026-11-24T21:21:30.403Z",
         "method": "deterministic editorial triage; not an AI or publication decision"
       }
+    },
+    {
+      "id": "candidate-src-iran-un-ceasefire-20260615-Sat, 28 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168881",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "published_at": "Sat, 28 Nov 2026 12:00:00 +0000",
+      "discovered_at": "2026-11-28T20:17:55.905Z",
+      "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the&amp;nbsp;devastating environmental toll of this year’s&amp;nbsp;conflict in the Middle East.",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 90,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "text mentions armed conflict"
+        ],
+        "generated_at": "2026-11-28T20:17:55.905Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
     }
   ],
   "errors": [
     {
       "source_id": "src-ftc-ai-comply",
       "error": "HTTP 404",
-      "checked_at": "2026-11-28T11:58:28.645Z",
-      "next_check_at": "2026-11-29T11:58:28.645Z"
+      "checked_at": "2026-11-28T20:17:55.063Z",
+      "next_check_at": "2026-11-29T20:17:55.063Z"
     },
     {
       "source_id": "src-big-tech-anchor",
       "error": "HTTP 404",
-      "checked_at": "2026-11-28T11:58:28.645Z",
-      "next_check_at": "2026-11-29T11:58:28.645Z"
+      "checked_at": "2026-11-28T20:17:55.063Z",
+      "next_check_at": "2026-11-29T20:17:55.063Z"
     }
   ]
 }
