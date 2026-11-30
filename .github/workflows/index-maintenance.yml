@@ -23,6 +23,10 @@ jobs:
         run: node --test tests/merge-candidates.test.mjs tests/apply-reviewed-candidates.test.mjs
       - name: Test source registry coverage
         run: node --test tests/source-registry.test.mjs
+      - name: Test research data imports for homepage rendering
+        run: node --test tests/research-data-integrity.test.mjs
+      - name: Check homepage module syntax
+        run: node --check js/app.js
       - name: Check forecast history is append-only
         env:
           FORECAST_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
