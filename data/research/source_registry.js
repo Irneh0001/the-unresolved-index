@@ -11,6 +11,7 @@ const topicByClaim = new Map(claims.map(claim => [claim.id, claim.topic_id]));
  */
 const feedOverrides = {
   "src-cbp-stats": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=immigration",
+  "src-cbo-outlook-2025": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=budget%20deficit%20debt",
   "src-birthright-citizenship-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=birthright%20citizenship",
   "src-epstein-accountability-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=epstein",
   "src-ukraine-russia-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=ukraine%20russia",
@@ -33,6 +34,7 @@ const feedOverrides = {
 
 const feedFilters = {
   "src-cbp-stats": ["immigration", "border", "asylum", "customs"],
+  "src-cbo-outlook-2025": ["budget", "deficit", "debt", "fiscal"],
   "src-birthright-citizenship-anchor": ["birthright", "citizenship", "nationality"],
   "src-epstein-accountability-anchor": ["epstein", "sex trafficking", "records disclosure"],
   "src-ukraine-russia-anchor": ["ukraine", "russia", "security assistance", "sanctions"],
