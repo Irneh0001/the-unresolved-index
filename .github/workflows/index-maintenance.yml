@@ -21,6 +21,8 @@ jobs:
       - run: npm run validate
       - name: Test reviewed update application
         run: node --test tests/merge-candidates.test.mjs tests/apply-reviewed-candidates.test.mjs
+      - name: Test source registry coverage
+        run: node --test tests/source-registry.test.mjs
       - name: Check forecast history is append-only
         env:
           FORECAST_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}

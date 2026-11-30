@@ -3,21 +3,55 @@ import { claims } from "./claims.js";
 
 const topicByClaim = new Map(claims.map(claim => [claim.id, claim.topic_id]));
 
+/*
+ * Every MVP topic has at least one discovery endpoint.  Federal Register
+ * search feeds are used for topics where an agency-specific RSS feed is not
+ * stable or does not exist; they are official, append-only publication feeds
+ * and are narrowed with title filters below.
+ */
 const feedOverrides = {
-  "src-ftc-ai-comply": "https://www.ftc.gov/feeds/press-release.xml",
-  "src-big-tech-anchor": "https://www.ftc.gov/feeds/press-release-competition.xml",
+  "src-cbp-stats": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=immigration",
+  "src-cbo-outlook-2025": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=budget%20deficit%20debt",
+  "src-birthright-citizenship-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=birthright%20citizenship",
+  "src-epstein-accountability-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=epstein",
+  "src-ukraine-russia-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=ukraine%20russia",
+  "src-israel-gaza-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=israel%20gaza",
+  "src-china-taiwan-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=china%20taiwan",
+  "src-tariffs-trade-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=tariff%20trade",
+  "src-social-security-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=social%20security",
+  "src-medicaid-financing-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=medicaid",
+  "src-government-restructuring-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=federal%20government%20reorganization",
+  "src-abortion-policy-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=abortion",
+  "src-housing-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=housing%20affordability",
+  "src-election-rules-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=election%20administration",
+  "src-law-enforcement-independence-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=law%20enforcement",
+  "src-ftc-ai-comply": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=artificial%20intelligence",
+  "src-big-tech-anchor": "https://www.federalregister.gov/documents/search.atom?conditions%5Bterm%5D=technology%20competition",
   "src-energy-grid-anchor": "https://www.eia.gov/rss/press_rss.xml",
   "src-fertility-anchor": "https://www.census.gov/newsroom/press-releases/by-year.xml",
-  "src-iran-un-ceasefire-20260615": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "src-iran-un-ceasefire-20260615": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
 };
 
 const feedFilters = {
-  "src-ftc-ai-comply": ["ai-powered", "artificial intelligence", "machine learning", "automated decision", "algorithmic"],
-  "src-big-tech-anchor": ["digital advertising", "semiconductor", "software", "cloud", "technology platform", "social media", "search engine", "online platform"],
+  "src-cbp-stats": ["immigration", "border", "asylum", "customs"],
+  "src-cbo-outlook-2025": ["budget", "deficit", "debt", "fiscal"],
+  "src-birthright-citizenship-anchor": ["birthright", "citizenship", "nationality"],
+  "src-epstein-accountability-anchor": ["epstein", "sex trafficking", "records disclosure"],
+  "src-ukraine-russia-anchor": ["ukraine", "russia", "security assistance", "sanctions"],
+  "src-israel-gaza-anchor": ["israel", "gaza", "palestinian", "middle east"],
+  "src-china-taiwan-anchor": ["china", "taiwan", "indo-pacific"],
+  "src-tariffs-trade-anchor": ["tariff", "trade", "export", "import", "customs", "commerce", "agreement"],
+  "src-social-security-anchor": ["social security", "retirement", "old-age", "disability insurance"],
+  "src-medicaid-financing-anchor": ["medicaid", "chip", "healthcare", "health care"],
+  "src-government-restructuring-anchor": ["reorganization", "reorganization plan", "federal government", "agency"],
+  "src-abortion-policy-anchor": ["abortion", "reproductive", "pregnancy"],
+  "src-housing-anchor": ["housing", "affordable housing", "mortgage", "rental"],
+  "src-election-rules-anchor": ["election", "voting", "ballot", "campaign"],
   "src-law-enforcement-independence-anchor": ["justice department", "fbi", "inspector general", "law enforcement", "prosecut", "oversight", "misconduct", "independence"],
+  "src-ftc-ai-comply": ["artificial intelligence", "ai", "machine learning", "automated decision", "algorithmic"],
+  "src-big-tech-anchor": ["technology", "digital advertising", "semiconductor", "software", "cloud", "technology platform", "social media", "search engine", "online platform", "competition"],
   "src-energy-grid-anchor": ["electricity", "grid", "power", "natural gas", "energy outlook", "data center"],
   "src-fertility-anchor": ["population", "birth", "fertility", "demographic", "migration"],
-  "src-tariffs-trade-anchor": ["tariff", "trade", "export", "import", "customs", "commerce", "agreement"],
   "src-iran-un-ceasefire-20260615": ["iran", "nuclear", "hormuz", "ceasefire", "sanctions", "iaea", "conflict", "negotiation"]
 };
 
