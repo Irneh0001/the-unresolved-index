@@ -44,4 +44,6 @@ export const positions = [
 
  {"id":"pos-iran-iaea-inspections-20261027","topic_id":"iran-war-end-state","actor":"International Atomic Energy Agency","position":"The IAEA calls for Iran nuclear inspections to resume, underscoring the need for renewed verification access.","position_type":"nuclear_verification_position","source_ids":["src-cand-iran-un-iaea-inspections-20261027"],"observed_at":"2026-10-27","status":"current"},
  {"id":"pos-iran-hormuz-security-20261113","topic_id":"iran-war-end-state","actor":"United Nations Security Council coverage / Bahrain request","position":"The Security Council discussion treats threats to Hormuz shipping and regional maritime security as requiring urgent diplomatic attention.","position_type":"maritime_security_position","source_ids":["src-cand-iran-un-hormuz-security-20261113"],"observed_at":"2026-11-13","status":"current"}
+,
+ {"id":"pos-iran-hormuz-environment-20261128","topic_id":"iran-war-end-state","actor":"Lewis Pugh and UN News","position":"Conflict-related environmental harm in and around the Strait of Hormuz merits public attention alongside military and humanitarian consequences.","position_type":"environmental_accountability_position","source_ids":["src-cand-iran-hormuz-environment-20261128"],"observed_at":"2026-11-28","status":"current"}
 ];
