@@ -1,25 +1,86 @@
 {
-  "checked_at": "2026-11-30T11:50:40.152Z",
+  "checked_at": "2026-12-01T02:32:43.492Z",
   "sources_checked": [
+    "src-cbp-stats",
+    "src-cbo-outlook-2025",
     "src-ftc-ai-comply",
+    "src-birthright-citizenship-anchor",
+    "src-epstein-accountability-anchor",
+    "src-ukraine-russia-anchor",
+    "src-israel-gaza-anchor",
+    "src-china-taiwan-anchor",
+    "src-tariffs-trade-anchor",
+    "src-social-security-anchor",
+    "src-medicaid-financing-anchor",
+    "src-government-restructuring-anchor",
+    "src-abortion-policy-anchor",
+    "src-housing-anchor",
+    "src-election-rules-anchor",
+    "src-law-enforcement-independence-anchor",
     "src-energy-grid-anchor",
     "src-fertility-anchor",
     "src-big-tech-anchor",
     "src-iran-un-ceasefire-20260615"
   ],
-  "candidates": [],
-  "errors": [
+  "candidates": [
     {
-      "source_id": "src-ftc-ai-comply",
-      "error": "HTTP 404",
-      "checked_at": "2026-11-30T11:50:40.152Z",
-      "next_check_at": "2026-12-01T11:50:40.152Z"
+      "id": "candidate-src-iran-un-ceasefire-20260615-Mon, 30 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168903",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "published_at": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "discovered_at": "2026-12-01T02:32:47.250Z",
+      "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 90,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "text mentions armed conflict"
+        ],
+        "generated_at": "2026-12-01T02:32:47.250Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
     },
     {
-      "source_id": "src-big-tech-anchor",
-      "error": "HTTP 404",
-      "checked_at": "2026-11-30T11:50:40.152Z",
-      "next_check_at": "2026-12-01T11:50:40.152Z"
+      "id": "candidate-src-iran-un-ceasefire-20260615-Mon, 30 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168898",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "published_at": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "discovered_at": "2026-12-01T02:32:47.250Z",
+      "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.&amp;nbsp;",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 70,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "no clear policy or conflict signal was detected in the title/excerpt"
+        ],
+        "generated_at": "2026-12-01T02:32:47.250Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
     }
-  ]
+  ],
+  "errors": []
 }
