@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T08:37:55.737Z",
+  "checked_at": "2026-12-07T22:59:53.398Z",
   "sources_checked": [
     "src-cbp-stats",
     "src-cbo-outlook-2025",
@@ -78,6 +78,64 @@
           "no clear policy or conflict signal was detected in the title/excerpt"
         ],
         "generated_at": "2026-12-01T02:32:47.250Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
+    },
+    {
+      "id": "candidate-src-iran-un-ceasefire-20260615-Mon, 07 Dec 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F12%2F1168949",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "published_at": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "discovered_at": "2026-12-07T22:59:54.222Z",
+      "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 90,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "text mentions Iran-related developments"
+        ],
+        "generated_at": "2026-12-07T22:59:54.222Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
+    },
+    {
+      "id": "candidate-src-iran-un-ceasefire-20260615-Mon, 07 Dec 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F12%2F1168946",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "published_at": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "discovered_at": "2026-12-07T22:59:54.222Z",
+      "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 90,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "text mentions armed conflict"
+        ],
+        "generated_at": "2026-12-07T22:59:54.222Z",
         "method": "deterministic editorial triage; not an AI or publication decision"
       }
     }
