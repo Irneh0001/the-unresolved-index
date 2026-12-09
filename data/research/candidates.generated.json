@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T05:54:27.575Z",
+  "checked_at": "2026-12-09T21:19:52.085Z",
   "sources_checked": [
     "src-cbp-stats",
     "src-cbo-outlook-2025",
@@ -136,6 +136,35 @@
           "text mentions armed conflict"
         ],
         "generated_at": "2026-12-07T22:59:54.222Z",
+        "method": "deterministic editorial triage; not an AI or publication decision"
+      }
+    },
+    {
+      "id": "candidate-src-iran-un-ceasefire-20260615-Wed, 09 Dec 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F12%2F1168967",
+      "source_id": "src-iran-un-ceasefire-20260615",
+      "topic_id": "iran-war-end-state",
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "published_at": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "discovered_at": "2026-12-09T21:19:56.010Z",
+      "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.&amp;nbsp;",
+      "review_status": "pending",
+      "proposed_claims": [],
+      "proposed_events": [],
+      "proposed_forecast_implications": [],
+      "automated_review_comment": {
+        "assessment": "likely_pertinent",
+        "score": 90,
+        "label": "likely pertinent",
+        "comment": "Automated triage finds a likely connection to the routed topic. Check the source and confirm the specific factual or interpretive relevance before approval.",
+        "basis": [
+          "routed to topic iran-war-end-state",
+          "discovered through source src-iran-un-ceasefire-20260615",
+          "source link is available",
+          "the feed supplies a substantive excerpt",
+          "text mentions armed conflict"
+        ],
+        "generated_at": "2026-12-09T21:19:56.010Z",
         "method": "deterministic editorial triage; not an AI or publication decision"
       }
     }
