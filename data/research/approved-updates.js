@@ -31,32 +31,187 @@ export const approvedUpdates = [
       ],
       "materiality": "context"
     }
-  }
-,
+  },
   {
     "candidate_id": "candidate-src-iran-un-ceasefire-20260615-Tue, 27 Oct 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F10%2F1168682",
     "applied_at": "2026-10-30T12:00:00.000Z",
-    "source": {"id":"src-cand-iran-un-iaea-inspections-20261027","title":"World News in Brief: ‘No safe place in Ukraine’, IAEA calls for Iran nuclear inspections, Kenya hosts thousands of Ethiopians fleeing clashes","publisher":"UN News","url":"https://news.un.org/feed/view/en/story/2026/10/1168682","published_at":"2026-10-27","retrieved_at":"2026-10-30","source_class":"primary_international","authority_level":4,"country":"Iran","domains":["Geopolitics","Law & rights"],"reliability_notes":"Mixed brief; only the attributed IAEA/Iran item was integrated.","supports_claims":["clm-iran-iaea-inspections-20261027"],"contradicts_claims":[]},
-    "event": {"id":"evt-iran-iaea-inspections-20261027","topic_id":"iran-war-end-state","date":"2026-10-27","title":"IAEA calls for Iran nuclear inspections to resume","description":"UN News reported an IAEA call for renewed inspections; unrelated Ukraine and Kenya items were excluded.","event_type":"nuclear_verification_statement","importance":85,"source_ids":["src-cand-iran-un-iaea-inspections-20261027"],"materiality":"material"}
-  }
-,
-  {
-    "candidate_id":"candidate-src-energy-grid-anchor-Tue, 10 Nov 2026 12:00:00 EST-https%3A%2F%2Fwww.eia.gov%2Fpressroom%2Freleases%2Fpress594.php",
-    "applied_at":"2026-11-13T12:00:00.000Z",
-    "source":{"id":"src-cand-eia-gas-storage-20261110","title":"EIA raises November natural gas storage forecast after warm start to month","publisher":"U.S. Energy Information Administration","url":"https://www.eia.gov/pressroom/releases/press594.php","published_at":"2026-11-10","retrieved_at":"2026-11-13","source_class":"primary_government","authority_level":5,"country":"United States","domains":["Economy"],"reliability_notes":"Official EIA storage forecast; conditional on stated weather and market assumptions.","supports_claims":["clm-eia-gas-storage-20261110"],"contradicts_claims":[]},
-    "event":{"id":"evt-eia-gas-storage-20261110","topic_id":"energy-grid","date":"2026-11-10","title":"EIA raises November natural-gas storage forecast","description":"EIA reported that a warm start to November increased expected U.S. natural-gas storage and eased near-term heating-demand pressure.","event_type":"energy_forecast","importance":65,"source_ids":["src-cand-eia-gas-storage-20261110"],"materiality":"material"}
-  }
-,
-  {
-    "candidate_id":"candidate-src-iran-un-ceasefire-20260615-Fri, 13 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168804",
-    "applied_at":"2026-11-30T12:00:00.000Z",
-    "source":{"id":"src-cand-iran-un-hormuz-security-20261113","title":"Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount","publisher":"UN News","url":"https://news.un.org/feed/view/en/story/2026/11/1168804","published_at":"2026-11-13","retrieved_at":"2026-11-30","source_class":"primary_international","authority_level":4,"country":"Iran","domains":["Geopolitics","Economy"],"reliability_notes":"UN News live Security Council coverage; conflict, shipping, and Hormuz conditions are reported as attributed current developments.","supports_claims":["clm-iran-hormuz-security-20261113"],"contradicts_claims":[]},
-    "event":{"id":"evt-iran-hormuz-security-20261113","topic_id":"iran-war-end-state","date":"2026-11-13","title":"Security Council discusses mounting Hormuz shipping threats","description":"UN News reported rising attacks on shipping, near-closure of the Strait of Hormuz, and unresolved diplomatic efforts.","event_type":"maritime_security_event","importance":95,"source_ids":["src-cand-iran-un-hormuz-security-20261113"],"materiality":"material"}
+    "source": {
+      "id": "src-cand-iran-un-iaea-inspections-20261027",
+      "title": "World News in Brief: ‘No safe place in Ukraine’, IAEA calls for Iran nuclear inspections, Kenya hosts thousands of Ethiopians fleeing clashes",
+      "publisher": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/10/1168682",
+      "published_at": "2026-10-27",
+      "retrieved_at": "2026-10-30",
+      "source_class": "primary_international",
+      "authority_level": 4,
+      "country": "Iran",
+      "domains": [
+        "Geopolitics",
+        "Law & rights"
+      ],
+      "reliability_notes": "Mixed brief; only the attributed IAEA/Iran item was integrated.",
+      "supports_claims": [
+        "clm-iran-iaea-inspections-20261027"
+      ],
+      "contradicts_claims": []
+    },
+    "event": {
+      "id": "evt-iran-iaea-inspections-20261027",
+      "topic_id": "iran-war-end-state",
+      "date": "2026-10-27",
+      "title": "IAEA calls for Iran nuclear inspections to resume",
+      "description": "UN News reported an IAEA call for renewed inspections; unrelated Ukraine and Kenya items were excluded.",
+      "event_type": "nuclear_verification_statement",
+      "importance": 85,
+      "source_ids": [
+        "src-cand-iran-un-iaea-inspections-20261027"
+      ],
+      "materiality": "material"
+    }
   },
   {
-    "candidate_id":"candidate-src-iran-un-ceasefire-20260615-Sat, 28 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168881",
-    "applied_at":"2026-11-30T12:00:00.000Z",
-    "source":{"id":"src-cand-iran-hormuz-environment-20261128","title":"Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll","publisher":"UN News","url":"https://news.un.org/feed/view/en/story/2026/11/1168881","published_at":"2026-11-28","retrieved_at":"2026-11-30","source_class":"primary_international","authority_level":4,"country":"Iran","domains":["Geopolitics","Environment"],"reliability_notes":"UN News report of an environmental advocacy event and its attributed account of conflict-related environmental harm; contextual evidence only.","supports_claims":["clm-iran-hormuz-environment-20261128"],"contradicts_claims":[]},
-    "event":{"id":"evt-iran-hormuz-environment-20261128","topic_id":"iran-war-end-state","date":"2026-11-28","title":"Environmental toll of the conflict highlighted across Hormuz","description":"UN News reported an advocacy swim across the Strait of Hormuz intended to highlight the conflict’s reported environmental toll.","event_type":"environmental_impact_event","importance":65,"source_ids":["src-cand-iran-hormuz-environment-20261128"],"materiality":"context"}
+    "candidate_id": "candidate-src-energy-grid-anchor-Tue, 10 Nov 2026 12:00:00 EST-https%3A%2F%2Fwww.eia.gov%2Fpressroom%2Freleases%2Fpress594.php",
+    "applied_at": "2026-11-13T12:00:00.000Z",
+    "source": {
+      "id": "src-cand-eia-gas-storage-20261110",
+      "title": "EIA raises November natural gas storage forecast after warm start to month",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/pressroom/releases/press594.php",
+      "published_at": "2026-11-10",
+      "retrieved_at": "2026-11-13",
+      "source_class": "primary_government",
+      "authority_level": 5,
+      "country": "United States",
+      "domains": [
+        "Economy"
+      ],
+      "reliability_notes": "Official EIA storage forecast; conditional on stated weather and market assumptions.",
+      "supports_claims": [
+        "clm-eia-gas-storage-20261110"
+      ],
+      "contradicts_claims": []
+    },
+    "event": {
+      "id": "evt-eia-gas-storage-20261110",
+      "topic_id": "energy-grid",
+      "date": "2026-11-10",
+      "title": "EIA raises November natural-gas storage forecast",
+      "description": "EIA reported that a warm start to November increased expected U.S. natural-gas storage and eased near-term heating-demand pressure.",
+      "event_type": "energy_forecast",
+      "importance": 65,
+      "source_ids": [
+        "src-cand-eia-gas-storage-20261110"
+      ],
+      "materiality": "material"
+    }
+  },
+  {
+    "candidate_id": "candidate-src-iran-un-ceasefire-20260615-Fri, 13 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168804",
+    "applied_at": "2026-11-30T12:00:00.000Z",
+    "source": {
+      "id": "src-cand-iran-un-hormuz-security-20261113",
+      "title": "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount",
+      "publisher": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168804",
+      "published_at": "2026-11-13",
+      "retrieved_at": "2026-11-30",
+      "source_class": "primary_international",
+      "authority_level": 4,
+      "country": "Iran",
+      "domains": [
+        "Geopolitics",
+        "Economy"
+      ],
+      "reliability_notes": "UN News live Security Council coverage; conflict, shipping, and Hormuz conditions are reported as attributed current developments.",
+      "supports_claims": [
+        "clm-iran-hormuz-security-20261113"
+      ],
+      "contradicts_claims": []
+    },
+    "event": {
+      "id": "evt-iran-hormuz-security-20261113",
+      "topic_id": "iran-war-end-state",
+      "date": "2026-11-13",
+      "title": "Security Council discusses mounting Hormuz shipping threats",
+      "description": "UN News reported rising attacks on shipping, near-closure of the Strait of Hormuz, and unresolved diplomatic efforts.",
+      "event_type": "maritime_security_event",
+      "importance": 95,
+      "source_ids": [
+        "src-cand-iran-un-hormuz-security-20261113"
+      ],
+      "materiality": "material"
+    }
+  },
+  {
+    "candidate_id": "candidate-src-iran-un-ceasefire-20260615-Sat, 28 Nov 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F11%2F1168881",
+    "applied_at": "2026-11-30T12:00:00.000Z",
+    "source": {
+      "id": "src-cand-iran-hormuz-environment-20261128",
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "publisher": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "published_at": "2026-11-28",
+      "retrieved_at": "2026-11-30",
+      "source_class": "primary_international",
+      "authority_level": 4,
+      "country": "Iran",
+      "domains": [
+        "Geopolitics",
+        "Environment"
+      ],
+      "reliability_notes": "UN News report of an environmental advocacy event and its attributed account of conflict-related environmental harm; contextual evidence only.",
+      "supports_claims": [
+        "clm-iran-hormuz-environment-20261128"
+      ],
+      "contradicts_claims": []
+    },
+    "event": {
+      "id": "evt-iran-hormuz-environment-20261128",
+      "topic_id": "iran-war-end-state",
+      "date": "2026-11-28",
+      "title": "Environmental toll of the conflict highlighted across Hormuz",
+      "description": "UN News reported an advocacy swim across the Strait of Hormuz intended to highlight the conflict’s reported environmental toll.",
+      "event_type": "environmental_impact_event",
+      "importance": 65,
+      "source_ids": [
+        "src-cand-iran-hormuz-environment-20261128"
+      ],
+      "materiality": "context"
+    }
+  },
+  {
+    "candidate_id": "candidate-src-iran-un-ceasefire-20260615-Mon, 07 Dec 2026 12:00:00 +0000-https%3A%2F%2Fnews.un.org%2Ffeed%2Fview%2Fen%2Fstory%2F2026%2F12%2F1168949",
+    "applied_at": "2026-12-15T12:00:00.000Z",
+    "source": {
+      "id": "src-reviewed-aa487140317e",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "publisher": "Configured discovery feed (src-iran-un-ceasefire-20260615)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "published_at": "Mon, 07 Dec 2026 12:00:00 +0000",
+      "retrieved_at": "2026-12-15",
+      "source_class": "candidate_feed",
+      "authority_level": 1,
+      "country": "United States",
+      "domains": [
+        "Geopolitics",
+        "Law & rights"
+      ],
+      "reliability_notes": "Candidate source retained after human approval; the UN report is used only for the attributed Security Council/monitoring update and requires continued corroboration.",
+      "supports_claims": [],
+      "contradicts_claims": []
+    },
+    "event": {
+      "id": "evt-reviewed-aa487140317e",
+      "topic_id": "iran-war-end-state",
+      "date": "2026-12-07",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "description": "Source-reported update retained after human approval: The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+      "event_type": "nuclear_verification_statement",
+      "importance": 85,
+      "source_ids": [
+        "src-reviewed-aa487140317e"
+      ],
+      "materiality": "material"
+    }
   }
 ];
