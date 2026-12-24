@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T18:55:25.286Z",
+  "checked_at": "2026-12-24T23:34:35.213Z",
   "sources_checked": [
     "src-cbp-stats",
     "src-cbo-outlook-2025",
@@ -144,8 +144,8 @@
     {
       "source_id": "src-energy-grid-anchor",
       "error": "HTTP 403",
-      "checked_at": "2026-12-24T18:55:25.286Z",
-      "next_check_at": "2026-12-27T18:55:25.286Z"
+      "checked_at": "2026-12-24T23:34:35.213Z",
+      "next_check_at": "2026-12-27T23:34:35.213Z"
     }
   ]
 }
