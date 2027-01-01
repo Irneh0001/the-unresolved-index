@@ -1,0 +1,11 @@
+{
+  "run_id": "infra-20270101T025412Z",
+  "timestamp": "2027-01-01T02:54:12.295401+00:00",
+  "research_mode": "infrastructure_only",
+  "topics_queued": 20,
+  "stale_topics": 20,
+  "material_changes_detected": null,
+  "resolution_candidates": null,
+  "validation_status": "PASS",
+  "no_research_performed": true
+}
